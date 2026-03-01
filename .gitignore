@@ -1,0 +1,23 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# datasets (DO NOT UPLOAD)
+data/
+*.csv
+*.pcap
+*.zip
+
+# model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# env
+.env
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
